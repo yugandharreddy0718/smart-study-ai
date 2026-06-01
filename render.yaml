@@ -1,0 +1,15 @@
+services:
+  - type: web_service
+    name: smartstudy-ai-backend
+    env: node
+    region: oregon
+    branch: main
+    plan: starter
+    root: server
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: GEMINI_API_KEY
+        fromDatabase: false
+      - key: ALLOWED_ORIGIN
+        fromDatabase: false
